@@ -1,0 +1,14 @@
+
+# Chroma向量数据库配置
+host: localhost
+port: 8000
+collection_name: yaml_config_demo
+tenant: demo_tenant
+database: demo_database
+timeout: 45s
+
+# 自定义选项
+options:
+  debug: true
+  batch_size: 100
+  max_retries: 3
